@@ -1,0 +1,164 @@
+/* Este archivo contiene todos los estilos personalizados del proyecto.
+   Bootstrap ya nos da muchos estilos listos para usar, pero aqui agregamos
+   o modificamos cosas que Bootstrap no tiene o que queremos que se vean diferente.
+   Todos los archivos PHP cargan este archivo junto con Bootstrap para que
+   la pagina se vea igual en todas las secciones del sitio. */
+
+
+/* ===== GENERAL ===== */
+
+/* Estilo base de toda la pagina */
+body {
+    background-color: #f0f2f5; /* Color gris muy claro de fondo para que no sea blanco puro */
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; /* Tipo de letra principal */
+    color: #333; /* Color del texto, un gris oscuro que es mas suave que el negro puro */
+}
+
+
+/* ===== NAVBAR ===== */
+
+/* Estilo del nombre o logo que aparece a la izquierda del navbar */
+.navbar-brand {
+    font-weight: 700; /* Texto en negritas */
+    font-size: 1.4rem; /* Tamano un poco mas grande que el texto normal */
+    letter-spacing: 1px; /* Separacion entre letras para que se vea mas elegante */
+}
+
+/* Le agregamos una sombra suave debajo del navbar para que se separe visualmente del contenido */
+.navbar {
+    box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+}
+
+
+/* ===== TARJETAS DE RESUMEN ===== */
+/* Estas son las 4 tarjetas que aparecen en index.php mostrando el conteo de tareas */
+
+.card-resumen {
+    border: none; /* Quitamos el borde que Bootstrap pone por defecto en las tarjetas */
+    border-radius: 12px; /* Esquinas redondeadas */
+    box-shadow: 0 4px 12px rgba(0,0,0,0.08); /* Sombra suave para que la tarjeta "flote" */
+    transition: transform 0.2s ease; /* Animacion suave cuando el mouse pasa por encima */
+}
+
+/* Cuando el mouse pasa sobre la tarjeta, sube un poquito para dar efecto de interactividad */
+.card-resumen:hover {
+    transform: translateY(-4px); /* Mueve la tarjeta 4 pixeles hacia arriba */
+}
+
+/* El numero grande que muestra la cantidad de tareas dentro de cada tarjeta */
+.card-resumen .numero {
+    font-size: 2.8rem; /* Tamano grande para que el numero sea lo primero que se vea */
+    font-weight: 700; /* En negritas */
+    line-height: 1; /* Reduce el espacio vertical alrededor del numero */
+}
+
+/* El texto pequeño debajo del numero que explica que representa */
+.card-resumen .etiqueta {
+    font-size: 0.95rem; /* Un poco mas pequeno que el texto normal */
+    color: #666; /* Gris medio para que no compita visualmente con el numero */
+    margin-top: 6px; /* Espacio entre el numero y la etiqueta */
+}
+
+/* El icono que aparece a la derecha dentro de cada tarjeta */
+.icono-card {
+    font-size: 2.2rem; /* Tamano grande para que sea visible */
+    opacity: 0.85; /* Un poco transparente para que no sea tan llamativo */
+}
+
+
+/* ===== TABLA ===== */
+/* Estilos para la tabla que muestra todas las tareas en tareas.php */
+
+/* El encabezado de la tabla con los nombres de las columnas */
+.tabla-tareas thead {
+    background-color: #343a40; /* Fondo oscuro igual al navbar */
+    color: #fff; /* Texto blanco para que contraste con el fondo oscuro */
+}
+
+/* Cuando el mouse pasa sobre una fila de la tabla, la resalta en azul claro */
+.tabla-tareas tbody tr:hover {
+    background-color: #e8f0fe;
+    cursor: pointer; /* Cambia el cursor a una mano para indicar que es interactivo */
+}
+
+
+/* ===== BADGES DE PRIORIDAD Y ESTADO ===== */
+/* Los badges son las etiquetas de colores que muestran la prioridad y el estado de cada tarea */
+
+/* Cada prioridad tiene su propio color para identificarla de un vistazo */
+.badge-alta     { background-color: #dc3545; color: #fff; } /* Rojo para alta prioridad */
+.badge-media    { background-color: #fd7e14; color: #fff; } /* Naranja para media prioridad */
+.badge-baja     { background-color: #198754; color: #fff; } /* Verde para baja prioridad */
+
+/* Cada estado tambien tiene su color */
+.badge-pendiente    { background-color: #ffc107; color: #333; } /* Amarillo para pendiente */
+.badge-completada   { background-color: #0d6efd; color: #fff; } /* Azul para completada */
+
+/* Estilo general que comparten todos los badges de prioridad y estado */
+.badge-prioridad,
+.badge-estado {
+    padding: 5px 10px; /* Espacio interno para que el texto no este pegado al borde */
+    border-radius: 20px; /* Bordes muy redondeados para que parezca una pastilla */
+    font-size: 0.8rem; /* Texto pequeno */
+    font-weight: 600; /* Semi-negritas */
+}
+
+
+/* ===== FORMULARIO ===== */
+/* Estilos para la tarjeta que contiene el formulario de crear y editar tareas */
+
+.card-formulario {
+    border: none; /* Sin borde */
+    border-radius: 12px; /* Esquinas redondeadas */
+    box-shadow: 0 4px 16px rgba(0,0,0,0.1); /* Sombra un poco mas pronunciada que las otras tarjetas */
+}
+
+/* El encabezado de la tarjeta del formulario donde dice "Crear Nueva Tarea" o "Editar Tarea" */
+.card-formulario .card-header {
+    border-radius: 12px 12px 0 0; /* Solo las esquinas de arriba son redondeadas */
+    font-size: 1.1rem;
+    font-weight: 600;
+}
+
+
+/* ===== BOTONES ===== */
+
+/* Estilo para los botones de Editar y Eliminar dentro de la tabla */
+.btn-accion {
+    padding: 4px 10px; /* Botones pequenos para que quepan bien dentro de la tabla */
+    font-size: 0.82rem;
+}
+
+
+/* ===== FOOTER ===== */
+
+/* La barra de pie de pagina que aparece al final en todas las paginas */
+footer {
+    background-color: #343a40; /* Mismo color oscuro que el navbar para consistencia */
+    color: #adb5bd; /* Gris claro para el texto */
+    font-size: 0.88rem; /* Texto un poco mas pequeno que el normal */
+}
+
+
+/* ===== SECCION HERO ===== */
+/* El hero es el bloque grande de bienvenida que aparece en index.php */
+
+.hero-section {
+    /* Fondo degradado que va de azul muy oscuro a azul medio */
+    background: linear-gradient(135deg, #1a1a2e 0%, #16213e 50%, #0f3460 100%);
+    color: #fff; /* Todo el texto en blanco */
+    padding: 60px 0 50px 0; /* Espacio interno arriba y abajo */
+    margin-bottom: 40px; /* Espacio entre el hero y el contenido que le sigue */
+}
+
+/* El titulo principal del hero */
+.hero-section h1 {
+    font-size: 2.4rem; /* Titulo grande */
+    font-weight: 700; /* En negritas */
+}
+
+/* El texto descriptivo debajo del titulo */
+.hero-section p {
+    font-size: 1.1rem;
+    opacity: 0.85; /* Un poco transparente para que se distinga del titulo */
+}
